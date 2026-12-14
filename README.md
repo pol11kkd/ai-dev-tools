@@ -14,8 +14,11 @@
 
 ## 📝 Статьи
 
-- [Building a Local-First AI Coding Assistant with Ollama](https://dev.to/l_o_54c2eee843f12a844b051/building-a-local-first-ai-coding-assistant-with-ollama-2jei)
+- [Building a Local-First AI Coding Assistant with Ollama](https://dev.to/l_o_54c2eee843f12a844b051/building-a-local-first-ai-coding-assistant-with-ollama-2jei) (Dev.to)
+- [RAG Patterns for Production Systems](articles/rag-patterns-production.md)
+- [Local LLM Quantization Guide](articles/local-llm-quantization-guide.md)
 - [Vector DB Showdown: Pinecone vs Weaviate vs Qdrant vs ChromaDB](articles/vector-db-comparison.md)
+- [AI Code Review Automation](articles/ai-code-review-automation.md)
 
 ## 🔗 Ссылки
 
