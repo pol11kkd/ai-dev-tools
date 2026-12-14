@@ -19,6 +19,7 @@
 - [Local LLM Quantization Guide](articles/local-llm-quantization-guide.md)
 - [Vector DB Showdown: Pinecone vs Weaviate vs Qdrant vs ChromaDB](articles/vector-db-comparison.md)
 - [AI Code Review Automation](articles/ai-code-review-automation.md)
+- [Building AI Agents with Browser Automation](articles/ai-agents-browser-automation.md)
 
 ## 🔗 Ссылки
 
