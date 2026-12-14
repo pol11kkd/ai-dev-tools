@@ -1,2 +1,34 @@
-# ai-dev-tools
-🤖 AI Dev Tools — Промпты, скрипты, шаблоны для разработчиков. Локальные LLM, RAG, AI-агенты, автоматизация кода.
+# 🤖 AI Dev Tools
+
+> **Промпты, скрипты, шаблоны для разработчиков** — готовые решения, чтобы не изобретать велосипед.
+
+## 📦 Каталог товаров
+
+| Товар | Цена | Описание |
+|-------|------|----------|
+| [🎯 50 Продвинутых промптов для кодинга](products/prompts-coding/) | 100₽ (1 USDT) | Рефакторинг, код-ревью, архитектура, тесты, документация, дебаг, безопасность, производительность, DevOps. 55 промптов в 10 категориях. |
+| [📋 Шаблоны код-ревью и PR-чеклисты](products/code-review-templates/) | 200₽ (2 USDT) | 5 типов ревью: Security, Performance, Architecture, Feature, Hotfix. 25+ чек-листов, GitHub Actions workflow. |
+| [⚡ Скрипт авто-PR](products/auto-pr-script/) | 300₽ (3 USDT) | Python CLI: анализ диффа → ветка → коммит → PR → AI-саммари → ревьюеры → CI → авто-мёрж. |
+
+🛒 **Купить:** [Telegram Shop Bot](https://t.me/AIfreeapi_bot) или [Канал](https://t.me/channel234443)
+
+## 📝 Статьи
+
+- [Building a Local-First AI Coding Assistant with Ollama](https://dev.to/l_o_54c2eee843f12a844b051/building-a-local-first-ai-coding-assistant-with-ollama-2jei)
+- [Vector DB Showdown: Pinecone vs Weaviate vs Qdrant vs ChromaDB](articles/vector-db-comparison.md)
+
+## 🔗 Ссылки
+
+- 📢 **Telegram Channel:** [@channel234443](https://t.me/channel234443)
+- 🤖 **Shop Bot:** [@AIfreeapi_bot](https://t.me/AIfreeapi_bot)
+- 📖 **Dev.to:** [@ai_dev_tools](https://dev.to/ai_dev_tools)
+- 🐦 **X/Twitter:** [@JetSettydutx](https://x.com/JetSettydutx)
+- 📝 **Hashnode:** [@aidevtools](https://hashnode.com/@aidevtools)
+
+## 🛠 Технологии
+
+`Python` `TypeScript` `AI/LLM` `RAG` `Vector Databases` `DevOps` `Automation`
+
+## 📄 Лицензия
+
+MIT — используй свободно, указывай авторство.
