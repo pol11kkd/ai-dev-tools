@@ -21,6 +21,8 @@
 - [Vector DB Showdown: Pinecone vs Weaviate vs Qdrant vs ChromaDB](articles/vector-db-comparison.md)
 - [AI Code Review Automation](articles/ai-code-review-automation.md)
 - [Building AI Agents with Browser Automation](articles/ai-agents-browser-automation.md)
+- [Fine-tuning vs RAG vs Prompt Engineering](articles/fine-tuning-vs-rag.md)
+- [Open Source AI Tools for Developers](articles/open-source-ai-tools.md)
 
 ## 🔗 Ссылки
 
