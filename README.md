@@ -12,9 +12,10 @@
 
 🛒 **Купить:** [Telegram Shop Bot](https://t.me/AIfreeapi_bot) или [Канал](https://t.me/channel234443)
 
-## 📝 Статьи
+## 📝 Статьи (Dev.to + GitHub)
 
-- [Building a Local-First AI Coding Assistant with Ollama](https://dev.to/l_o_54c2eee843f12a844b051/building-a-local-first-ai-coding-assistant-with-ollama-2jei) (Dev.to)
+- [Complete Tutorial: Quantize LLMs Locally with GGUF, AWQ, GPTQ](articles/quantize-llm-locally.md) — Dev.to
+- [Build a RAG System from Scratch: Vector DB + Embeddings + LLM](articles/build-rag-system.md) — Dev.to
 - [RAG Patterns for Production Systems](articles/rag-patterns-production.md)
 - [Local LLM Quantization Guide](articles/local-llm-quantization-guide.md)
 - [Vector DB Showdown: Pinecone vs Weaviate vs Qdrant vs ChromaDB](articles/vector-db-comparison.md)
