@@ -24,6 +24,7 @@
 - [Fine-tuning vs RAG vs Prompt Engineering](articles/fine-tuning-vs-rag.md)
 - [Open Source AI Tools for Developers](articles/open-source-ai-tools.md)
 - [Production RAG Monitoring](articles/production-rag-monitoring.md)
+- [LLM Evaluation Frameworks](articles/llm-evaluation-frameworks.md)
 
 ## 🔗 Ссылки
 
