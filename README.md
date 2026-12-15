@@ -1,21 +1,22 @@
 # 🤖 AI Dev Tools
 
-> **Промпты, скрипты, шаблоны для разработчиков** — готовые решения, чтобы не изобретать велосипед.
+> **Prompts, scripts, templates for developers** — ready-to-use solutions to avoid reinventing the wheel.
 
-## 📦 Каталог товаров
+## 📦 Product Catalog
 
-| Товар | Цена | Описание |
-|-------|------|----------|
-| [🎯 50 Продвинутых промптов для кодинга](products/prompts-coding/) | 100₽ (1 USDT) | Рефакторинг, код-ревью, архитектура, тесты, документация, дебаг, безопасность, производительность, DevOps. 55 промптов в 10 категориях. |
-| [📋 Шаблоны код-ревью и PR-чеклисты](products/code-review-templates/) | 200₽ (2 USDT) | 5 типов ревью: Security, Performance, Architecture, Feature, Hotfix. 25+ чек-листов, GitHub Actions workflow. |
-| [⚡ Скрипт авто-PR](products/auto-pr-script/) | 300₽ (3 USDT) | Python CLI: анализ диффа → ветка → коммит → PR → AI-саммари → ревьюеры → CI → авто-мёрж. |
+| Product | Price | Description |
+|---------|-------|-------------|
+| [🎯 50 Advanced Coding Prompts](products/prompts-coding/) |  (1 USDT) | 55 prompts for refactoring, code review, architecture, testing, documentation, debugging, security, performance, DevOps. 10 categories. |
+| [📋 Code Review Templates & PR Checklists](products/code-review-templates/) |  (2 USDT) | 5 review types: Security, Performance, Architecture, Feature, Hotfix. 25+ checklists, GitHub Actions workflow. |
+| [⚡ Auto-PR Script](products/auto-pr-script/) |  (3 USDT) | Python CLI: diff analysis → branch → commit → PR → AI summary → reviewers → CI → auto-merge. |
 
-🛒 **Купить:** [Telegram Shop Bot](https://t.me/AIfreeapi_bot) или [Канал](https://t.me/channel234443)
+🛒 **Buy:** [Telegram Shop Bot](https://t.me/AIfreeapi_bot) or [Channel](https://t.me/channel234443)
 
-## 📝 Статьи (Dev.to + GitHub)
+## 📝 Articles (Dev.to + GitHub)
 
-- [Complete Tutorial: Quantize LLMs Locally with GGUF, AWQ, GPTQ](articles/quantize-llm-locally.md) — Dev.to
-- [Build a RAG System from Scratch: Vector DB + Embeddings + LLM](articles/build-rag-system.md) — Dev.to
+- [Building a Local-First AI Coding Assistant with Ollama](https://dev.to/l_o_54c2eee843f12a844b051/building-a-local-first-ai-coding-assistant-with-ollama-2jei) (Dev.to)
+- [Complete Tutorial: Quantize LLMs Locally with GGUF, AWQ, GPTQ](articles/quantize-llm-locally.md) (Dev.to)
+- [Build a RAG System from Scratch: Vector DB + Embeddings + LLM](articles/build-rag-system.md) (Dev.to)
 - [RAG Patterns for Production Systems](articles/rag-patterns-production.md)
 - [Local LLM Quantization Guide](articles/local-llm-quantization-guide.md)
 - [Vector DB Showdown: Pinecone vs Weaviate vs Qdrant vs ChromaDB](articles/vector-db-comparison.md)
@@ -26,7 +27,7 @@
 - [Production RAG Monitoring](articles/production-rag-monitoring.md)
 - [LLM Evaluation Frameworks](articles/llm-evaluation-frameworks.md)
 
-## 🔗 Ссылки
+## 🔗 Links
 
 - 📢 **Telegram Channel:** [@channel234443](https://t.me/channel234443)
 - 🤖 **Shop Bot:** [@AIfreeapi_bot](https://t.me/AIfreeapi_bot)
@@ -34,10 +35,10 @@
 - 🐦 **X/Twitter:** [@JetSettydutx](https://x.com/JetSettydutx)
 - 📝 **Hashnode:** [@aidevtools](https://hashnode.com/@aidevtools)
 
-## 🛠 Технологии
+## 🛠 Technologies
 
 `Python` `TypeScript` `AI/LLM` `RAG` `Vector Databases` `DevOps` `Automation`
 
-## 📄 Лицензия
+## 📄 License
 
-MIT — используй свободно, указывай авторство.
+MIT — use freely, attribution appreciated.
