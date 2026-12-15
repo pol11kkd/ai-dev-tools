@@ -6,9 +6,9 @@
 
 | Product | Price | Description |
 |---------|-------|-------------|
-| [🎯 50 Advanced Coding Prompts](products/prompts-coding/) |  (1 USDT) | 55 prompts for refactoring, code review, architecture, testing, documentation, debugging, security, performance, DevOps. 10 categories. |
-| [📋 Code Review Templates & PR Checklists](products/code-review-templates/) |  (2 USDT) | 5 review types: Security, Performance, Architecture, Feature, Hotfix. 25+ checklists, GitHub Actions workflow. |
-| [⚡ Auto-PR Script](products/auto-pr-script/) |  (3 USDT) | Python CLI: diff analysis → branch → commit → PR → AI summary → reviewers → CI → auto-merge. |
+| [🎯 50 Advanced Coding Prompts](products/prompts-coding/) | **$1** (1 USDT) | 55 prompts for refactoring, code review, architecture, testing, documentation, debugging, security, performance, DevOps. 10 categories. |
+| [📋 Code Review Templates & PR Checklists](products/code-review-templates/) | **$2** (2 USDT) | 5 review types: Security, Performance, Architecture, Feature, Hotfix. 25+ checklists, GitHub Actions workflow. |
+| [⚡ Auto-PR Script](products/auto-pr-script/) | **$3** (3 USDT) | Python CLI: diff analysis → branch → commit → PR → AI summary → reviewers → CI → auto-merge. |
 
 🛒 **Buy:** [Telegram Shop Bot](https://t.me/AIfreeapi_bot) or [Channel](https://t.me/channel234443)
 
